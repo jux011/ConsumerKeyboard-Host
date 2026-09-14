@@ -1,4 +1,4 @@
-###### Hardware used:
+#### Hardware used:
 
 [waveshare RP2040-PiZero](https://www.waveshare.com/wiki/RP2040-PiZero)
 
@@ -10,7 +10,7 @@ _no bluetooth, 2.4ghz_
 
 _wired only_
 
-###### Software used:
+#### Software used:
 
 Arduino IDE 2.3.9
 
@@ -18,7 +18,7 @@ earlephilhower/arduino-pico  4.5.2
 
 Adafruit TinyUSB  3.7.7
 
-###### Objective:
+#### Objective:
 
 1. Reimplement example sketch Adafruit TinyUSB Library/Dualrole/HID/hid_remapper.ino
 2. Enumerate keyboard attached to GPIO and parse the HID report descriptor
@@ -26,7 +26,7 @@ Adafruit TinyUSB  3.7.7
 4. change hid_remapper.ino as little as possible
 5. work with all keyboards I have in front of me
 
-###### Test devices:
+#### Test devices:
 
 Dell KB216
 
@@ -36,11 +36,11 @@ Skyloong GK104
 
 Keychron K10PRO
 
-###### Test setup:
+#### Test setup:
 
 ![](./pics/IMG_20260601_150054728.jpg)
 
-###### Software setup:
+#### Software setup:
 
 1. Download zipfile from GitHub
 
