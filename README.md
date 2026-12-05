@@ -43,13 +43,23 @@ Keychron K10PRO
 #### Software setup:
 
 1. Download zipfile from GitHub
-
+   
    GitHub -> Code ▾ -> Download ZIP
 
 2. Import as Arduino IDE Library
-
+   
    Arduino IDE -> Sketch -> Include Library -> Add .ZIP Library... -> Select ZIP file
 
 3. Open hid_remapper example
-
+   
    Arduino IDE -> File -> Examples -> ConsumerKeyboard_Host -> hid_remapper.ino
+
+4. Select board in Arduino IDE
+   
+   Arduino IDE -> Tools -> Board: -> Waveshare RP2040 PiZero
+
+5. Setup rp2040 flashing settings
+   
+   Arduino IDE -> Tools -> CPU Speed: -> 240 MHz
+   
+   Arduino IDE -> Tools -> USB Stack: -> Adafruit TinyUSB
